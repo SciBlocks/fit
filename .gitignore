@@ -1,0 +1,19 @@
+# environments and caches: made on each machine, never committed
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+
+# editors
+.idea/
+.vscode/
+
+# local settings and the projects of the standalone server
+.env
+/data/
+*.db
+*.sqlite3
